@@ -1,0 +1,14 @@
+{{page-title "Users"}}
+
+<h2>User List</h2>
+
+<ul>
+  {{#each @model as |user|}}
+    <li>
+      <strong>{{user.name}}</strong> <br>
+      <small>{{user.email}}</small>
+    </li>
+  {{else}}
+    <li>No users found.</li>
+  {{/each}}
+</ul>
